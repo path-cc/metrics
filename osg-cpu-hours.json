@@ -1,8 +1,8 @@
 {
  "all_non_lhc": [
-  "1,449,252",
-  "47,800,550",
-  "492,665,036"
+  "1,590,879",
+  "48,194,832",
+  "493,226,342"
  ],
  "amnh_count": [
   2,
@@ -25,9 +25,9 @@
   ]
  ],
  "amnh_usage": [
-  "13,957",
-  "299,480",
-  "6,925,097"
+  "21,573",
+  "302,751",
+  "6,905,892"
  ],
  "campus_orgs": [
   "0",
@@ -43,6 +43,7 @@
   [
    "AMNH-Huxley-CE1 (amnh-huxley-ce1.svc.osg-htc.org)",
    "AMNH-Mendel-CE1 (amnh-mendel-ce1.svc.osg-htc.org)",
+   "ASU-Sol-CE1 (asu-sol-ce1.svc.opensciencegrid.org)",
    "Alabama-CHPC-CE1 (ua-hpc-ce1.svc.osg-htc.org)",
    "Boise-State-Borah-CE1 (boise-state-borah-ce1.svc.osg-htc.org)",
    "Duke-NCShare-CE1 (duke-ncshare-ce1.svc.osg-htc.org)",
@@ -50,7 +51,6 @@
    "Hawaii-Koa-CE1 (hawaii-koa-ce1.svc.osg-htc.org)",
    "LEHIGH-HAWK-CE (osg-hawk-ce.cc.lehigh.edu)",
    "LSUHSC-Tigerfish-CE2 (lsuhsc-tf-ce2.svc.opensciencegrid.org)",
-   "Langston-Lion-CE1 (langston-lion-ce1.svc.osg-htc.org)",
    "MI-HORUS-CE2 (mi-horus-ce2.svc.osg-htc.org)",
    "MSU-DataMachine-CE1 (msu-datamachine-ce1.svc.opensciencegrid.org)",
    "MTState-Tempest-CE1 (mtstate-tempest-ce1.svc.opensciencegrid.org)",
@@ -59,7 +59,7 @@
    "NCSU-OSG-CE1 (ncsu-osg-ce1.svc.osg-htc.org)",
    "ND-CAML-GPU-CE1 (nd-caml-gpu-ce1.svc.osg-htc.org)",
    "NMSU-Discovery-CE1 (nmsu-discovery-ce1.svc.osg-htc.org)",
-   "OU-Sooner-CE1 (ou-sooner-ce1.svc.osg-htc.org)",
+   "ORU-Titan-CE1 (oru-titan-ce1.svc.opensciencegrid.org)",
    "PDX-Coeus-CE1 (pdx-coeus-ce1.svc.osg-htc.org)",
    "PDX-Orca-CE1 (pdx-orca-ce1.svc.osg-htc.org)",
    "PSU-LIGO (psu-ligo-ce1.svc.opensciencegrid.org)",
@@ -237,30 +237,30 @@
   ]
  ],
  "cc_star_gpu_usage": [
-  "6,270",
-  "210,458",
-  "2,470,479"
+  "8,191",
+  "209,867",
+  "2,478,970"
  ],
  "cc_star_usage": [
-  "1,022,517",
-  "27,886,226",
-  "306,452,217"
+  "930,743",
+  "27,774,889",
+  "306,651,038"
  ],
  "gpu_usage": [
-  "21,114",
-  "677,527",
-  "6,014,269"
+  "20,112",
+  "682,566",
+  "6,025,496"
  ],
- "last_update": 1795935053,
- "last_update_str": "2026-11-29 00:50",
+ "last_update": 1796021512,
+ "last_update_str": "2026-11-30 00:51",
  "multi_inst": [
-  "354,167",
-  "17,357,089",
-  "147,630,979"
+  "315,126",
+  "17,526,869",
+  "147,869,052"
  ],
  "osg_connect": [
-  "1,095,084",
-  "30,443,461",
-  "344,871,735"
+  "1,275,752",
+  "30,667,962",
+  "345,194,967"
  ]
 }
