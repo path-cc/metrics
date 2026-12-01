@@ -1,7 +1,7 @@
 {
-  "begin_date": "2026-10-31",
-  "end_date": "2026-11-29",
-  "generated_at": "2026-11-30 00:51",
+  "begin_date": "2026-11-01",
+  "end_date": "2026-11-30",
+  "generated_at": "2026-12-01 00:51",
   "oscf": {
     "facilities": [
       "American Museum of Natural History",
@@ -63,7 +63,6 @@
       "University of Alabama",
       "University of Alabama in Huntsville",
       "University of Arkansas at Little Rock",
-      "University of California, Irvine",
       "University of California, Merced",
       "University of California, Riverside",
       "University of California, San Diego",
@@ -96,7 +95,7 @@
       "Villanova University",
       "Wayne State University"
     ],
-    "num_facilities": 91
+    "num_facilities": 90
   },
   "oscf_or_osdf": {
     "facilities": [
@@ -175,7 +174,6 @@
       "University of Alabama in Huntsville",
       "University of Amsterdam",
       "University of Arkansas at Little Rock",
-      "University of California, Irvine",
       "University of California, Merced",
       "University of California, Riverside",
       "University of California, San Diego",
@@ -208,7 +206,7 @@
       "Villanova University",
       "Wayne State University"
     ],
-    "num_facilities": 107
+    "num_facilities": 106
   },
   "osdf": {
     "facilities": [

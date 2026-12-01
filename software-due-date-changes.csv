@@ -1,10 +1,12 @@
 Issue key,Assignee,Original Due Date,Current Due Date,Number of Due Date Changes
+HTCONDOR-4113,John (TJ) Knoeller,None,None,0
+HTCONDOR-4111,Greg Thain,None,None,0
 HTCONDOR-4108,Cole Bollig,None,None,0
 HTCONDOR-4107,John (TJ) Knoeller,None,None,0
 HTCONDOR-4105,Greg Thain,None,None,0
 HTCONDOR-4104,Greg Thain,None,None,0
 HTCONDOR-4103,Greg Thain,None,None,0
-HTCONDOR-4101,Greg Thain,None,None,0
+HTCONDOR-4101,Jaime Frey,None,None,0
 HTCONDOR-4100,Jaime Frey,None,None,0
 HTCONDOR-4098,Jaime Frey,None,None,0
 HTCONDOR-4096,Greg Thain,None,None,0
@@ -497,7 +499,6 @@ HTCONDOR-3477,Greg Thain,None,None,0
 HTCONDOR-3476,Jaime Frey,None,None,0
 HTCONDOR-3475,Todd Tannenbaum,None,None,0
 HTCONDOR-3474,Todd L Miller,None,None,0
-HTCONDOR-3473,Todd L Miller,None,None,0
 HTCONDOR-3472,Jaime Frey,None,None,0
 HTCONDOR-3471,Brian Bockelman,None,None,0
 HTCONDOR-3470,Todd Tannenbaum,None,None,0
@@ -3719,6 +3720,7 @@ HTCONDOR-3,None,None,None,0
 HTCONDOR-2,Greg Thain,None,None,0
 HTCONDOR-1,Greg Thain,None,None,0
 SOFTWARE-6460,Mat Selmeci,None,None,0
+SOFTWARE-6457,Tim Theisen,None,2026-12-03,1
 SOFTWARE-6456,MATTHEW WESTPHALL,2026-11-16,2026-11-16,0
 SOFTWARE-6454,None,None,None,0
 SOFTWARE-6452,Mat Selmeci,None,None,0
