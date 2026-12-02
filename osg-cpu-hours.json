@@ -1,8 +1,8 @@
 {
  "all_non_lhc": [
-  "1,450,247",
-  "48,152,370",
-  "493,865,226"
+  "1,098,251",
+  "48,614,519",
+  "494,665,669"
  ],
  "amnh_count": [
   2,
@@ -25,9 +25,9 @@
   ]
  ],
  "amnh_usage": [
-  "36,258",
-  "325,356",
-  "6,916,698"
+  "17,112",
+  "333,554",
+  "6,922,445"
  ],
  "campus_orgs": [
   "0",
@@ -35,7 +35,7 @@
   "162,322"
  ],
  "cc_star_count": [
-  40,
+  39,
   40,
   50
  ],
@@ -79,7 +79,6 @@
    "UTC-Epyc (utc-epyc-ce1.svc.opensciencegrid.org)",
    "UTEP-Punakha-CE1 (utep-punakha-ce1.svc.osg-htc.org)",
    "UWM-Mortimer-CE1 (uwm-mortimer-ce1.svc.osg-htc.org)",
-   "VU-AUGIE-CE1 (vu-augie-ce1.svc.opensciencegrid.org)",
    "WSU-GRID-CE1 (wsu-grid-ce1.svc.opensciencegrid.org)"
   ],
   [
@@ -178,7 +177,7 @@
   ]
  ],
  "cc_star_gpu_count": [
-  12,
+  13,
   15,
   21
  ],
@@ -191,6 +190,7 @@
    "ND-CAML-GPU-CE1 (nd-caml-gpu-ce1.svc.osg-htc.org)",
    "OU-Sooner-CE1 (ou-sooner-ce1.svc.osg-htc.org)",
    "PDX-Coeus-CE1 (pdx-coeus-ce1.svc.osg-htc.org)",
+   "SLU-Libra-CE1 (slu-libra-ce1.svc.osg-htc.org)",
    "TCNJ-ELSA-CE2 (tcnj-elsa-ce2.svc.opensciencegrid.org)",
    "UIUC-TGI-RAILS-CE1 (uiuc-tgi-rails-ce1.svc.osg-htc.org)",
    "UTC-Epyc (utc-epyc-ce1.svc.opensciencegrid.org)",
@@ -239,30 +239,30 @@
   ]
  ],
  "cc_star_gpu_usage": [
-  "6,802",
-  "197,140",
-  "2,485,770"
+  "3,657",
+  "194,732",
+  "2,489,513"
  ],
  "cc_star_usage": [
-  "1,363,874",
-  "28,362,275",
-  "307,056,112"
+  "796,859",
+  "28,158,791",
+  "307,404,289"
  ],
  "gpu_usage": [
-  "21,340",
-  "680,991",
-  "6,039,462"
+  "20,636",
+  "692,196",
+  "6,047,730"
  ],
- "last_update": 1796107916,
- "last_update_str": "2026-12-01 00:51",
+ "last_update": 1796194243,
+ "last_update_str": "2026-12-02 00:50",
  "multi_inst": [
-  "296,169",
-  "17,445,803",
-  "148,016,945"
+  "359,613",
+  "18,142,368",
+  "148,990,685"
  ],
  "osg_connect": [
-  "1,154,077",
-  "30,706,567",
-  "345,685,958"
+  "738,638",
+  "30,472,151",
+  "345,512,662"
  ]
 }
