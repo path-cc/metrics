@@ -1,4 +1,5 @@
 Issue key,Assignee,Original Due Date,Current Due Date,Number of Due Date Changes
+HTCONDOR-4131,John (TJ) Knoeller,None,None,0
 HTCONDOR-4127,Todd L Miller,None,None,0
 HTCONDOR-4113,John (TJ) Knoeller,None,None,0
 HTCONDOR-4111,Greg Thain,None,None,0
@@ -3721,7 +3722,10 @@ HTCONDOR-4,Greg Thain,None,None,0
 HTCONDOR-3,None,None,None,0
 HTCONDOR-2,Greg Thain,None,None,0
 HTCONDOR-1,Greg Thain,None,None,0
+SOFTWARE-6462,Mat Selmeci,None,None,0
+SOFTWARE-6461,MATTHEW WESTPHALL,None,None,0
 SOFTWARE-6460,Mat Selmeci,None,None,0
+SOFTWARE-6459,Tim Theisen,None,None,0
 SOFTWARE-6457,Tim Theisen,None,2026-12-03,1
 SOFTWARE-6456,MATTHEW WESTPHALL,2026-11-16,2026-11-16,0
 SOFTWARE-6454,None,None,None,0
@@ -3735,7 +3739,7 @@ SOFTWARE-6442,Tim Theisen,None,None,0
 SOFTWARE-6441,Tim Theisen,None,None,0
 SOFTWARE-6440,MATTHEW WESTPHALL,2026-11-11,2026-11-11,0
 SOFTWARE-6438,Tim Theisen,None,None,0
-SOFTWARE-6437,MATTHEW WESTPHALL,None,None,0
+SOFTWARE-6437,Tim Theisen,None,None,0
 SOFTWARE-6436,MATTHEW WESTPHALL,None,None,0
 SOFTWARE-6435,MATTHEW WESTPHALL,None,None,0
 SOFTWARE-6434,Tim Theisen,None,None,0
@@ -3752,6 +3756,7 @@ SOFTWARE-6423,Mat Selmeci,None,None,0
 SOFTWARE-6419,Mat Selmeci,None,None,0
 SOFTWARE-6417,Tim Theisen,None,None,0
 SOFTWARE-6416,MATTHEW WESTPHALL,None,None,0
+SOFTWARE-6415,Mat Selmeci,None,None,0
 SOFTWARE-6414,Mat Selmeci,None,None,0
 SOFTWARE-6413,Jason Patton,2026-09-04,2026-09-04,0
 SOFTWARE-6411,MATTHEW WESTPHALL,None,None,0
@@ -4674,6 +4679,7 @@ SOFTWARE-5361,Carl Edquist,None,None,0
 SOFTWARE-5360,Brian Lin,None,None,0
 SOFTWARE-5359,Tim Theisen,None,None,0
 SOFTWARE-5357,Mat Selmeci,None,None,0
+SOFTWARE-5356,Mat Selmeci,None,None,0
 SOFTWARE-5355,Mat Selmeci,None,None,0
 SOFTWARE-5354,MATTHEW WESTPHALL,None,2024-01-12,2
 SOFTWARE-5353,Mat Selmeci,None,None,0
@@ -5732,6 +5738,7 @@ SOFTWARE-4221,Brian Lin,None,2021-02-26,2
 SOFTWARE-4220,Brian Lin,None,None,0
 SOFTWARE-4219,Tim Theisen,None,None,0
 SOFTWARE-4218,Tim Theisen,None,None,0
+SOFTWARE-4217,Mat Selmeci,None,None,0
 SOFTWARE-4216,Mat Selmeci,None,None,0
 SOFTWARE-4215,Tim Theisen,None,None,0
 SOFTWARE-4214,Brian Lin,None,None,0
