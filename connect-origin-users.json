@@ -1,6 +1,8 @@
 {
-    "Active Users": 64,
+    "Active Users": 69,
     "Date Range:": "01 Dec 2026 - 31 Dec 2026",
-    "New Users (directory paths)": [],
-    "Number of new users": 0
+    "New Users (directory paths)": [
+        "/ospool/ap40/data/roche.deguzman"
+    ],
+    "Number of new users": 1
 }

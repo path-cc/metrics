@@ -1,7 +1,7 @@
 {
-  "begin_date": "2026-11-03",
-  "end_date": "2026-12-02",
-  "generated_at": "2026-12-03 00:51",
+  "begin_date": "2026-11-04",
+  "end_date": "2026-12-03",
+  "generated_at": "2026-12-04 00:51",
   "oscf": {
     "facilities": [
       "American Museum of Natural History",
@@ -27,6 +27,7 @@
       "Indiana University",
       "Inter-University Centre for Astronomy and Astrophysics",
       "Jackson State University",
+      "Joint Institute for Nuclear Research",
       "Kansas State University",
       "Kent State University",
       "Lafayette College",
@@ -95,7 +96,7 @@
       "Villanova University",
       "Wayne State University"
     ],
-    "num_facilities": 90
+    "num_facilities": 91
   },
   "oscf_or_osdf": {
     "facilities": [
@@ -129,6 +130,7 @@
       "Internet2",
       "Istituto Nazionale di Fisica Nucleare, Sezione di Bologna",
       "Jackson State University",
+      "Joint Institute for Nuclear Research",
       "Kansas State University",
       "Kennesaw State University",
       "Kent State University",
@@ -206,7 +208,7 @@
       "Villanova University",
       "Wayne State University"
     ],
-    "num_facilities": 106
+    "num_facilities": 107
   },
   "osdf": {
     "facilities": [
