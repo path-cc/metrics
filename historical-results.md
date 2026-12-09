@@ -1,6 +1,18 @@
 Historical Metric Results
 =========================
 
+[`2026-12-09_1227.software-due-date-changes.csv`](historical/2026-12-09_1227.software-due-date-changes.csv)
+
+[`2026-12-09_1227.osg-waittime.csv`](historical/2026-12-09_1227.osg-waittime.csv)
+
+[`2026-12-09_1227.osg-cpu-hours.json`](historical/2026-12-09_1227.osg-cpu-hours.json)
+
+[`2026-12-09_1227.connect-origin-users.json`](historical/2026-12-09_1227.connect-origin-users.json)
+
+[`2026-12-09_1227.campuses-with-active-researchers.csv`](historical/2026-12-09_1227.campuses-with-active-researchers.csv)
+
+[`2026-12-09_1227.campus-contributions.json`](historical/2026-12-09_1227.campus-contributions.json)
+
 [`2026-12-09_0055.software-due-date-changes.csv`](historical/2026-12-09_0055.software-due-date-changes.csv)
 
 [`2026-12-09_0055.osg-waittime.csv`](historical/2026-12-09_0055.osg-waittime.csv)
