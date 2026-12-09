@@ -1,8 +1,8 @@
 {
  "all_non_lhc": [
-  "1,190,531",
-  "45,718,679",
-  "493,150,843"
+  "1,576,236",
+  "48,498,002",
+  "496,975,016"
  ],
  "amnh_count": [
   0,
@@ -23,8 +23,8 @@
  ],
  "amnh_usage": [
   "0",
-  "282,259",
-  "6,774,463"
+  "259,883",
+  "6,740,098"
  ],
  "campus_orgs": [
   "0",
@@ -32,25 +32,28 @@
   "162,322"
  ],
  "cc_star_count": [
-  31,
+  34,
   40,
   50
  ],
  "cc_star_fqdns": [
   [
+   "ASU-Sol-CE1 (asu-sol-ce1.svc.opensciencegrid.org)",
+   "Alabama-CHPC-CE1 (ua-hpc-ce1.svc.osg-htc.org)",
+   "Boise-State-Borah-CE1 (boise-state-borah-ce1.svc.osg-htc.org)",
    "Duke-NCShare-CE1 (duke-ncshare-ce1.svc.osg-htc.org)",
+   "FANDM-ITS-CE1 (fandm-its-ce1.svc.opensciencegrid.org)",
    "Hawaii-Koa-CE1 (hawaii-koa-ce1.svc.osg-htc.org)",
    "LEHIGH-HAWK-CE (osg-hawk-ce.cc.lehigh.edu)",
    "LSUHSC-Tigerfish-CE2 (lsuhsc-tf-ce2.svc.opensciencegrid.org)",
+   "Langston-Lion-CE1 (langston-lion-ce1.svc.osg-htc.org)",
    "MI-HORUS-CE2 (mi-horus-ce2.svc.osg-htc.org)",
-   "MSU-DataMachine-CE1 (msu-datamachine-ce1.svc.opensciencegrid.org)",
    "MTState-Tempest-CE1 (mtstate-tempest-ce1.svc.opensciencegrid.org)",
+   "Maine-Penobscot-CE1 (maine-penobscot-ce1.svc.opensciencegrid.org)",
    "Missouri-Hellbender-CE1 (missouri-hellbender-ce1.svc.opensciencegrid.org)",
-   "NCSU-OSG-CE1 (ncsu-osg-ce1.svc.osg-htc.org)",
    "ND-CAML-GPU-CE1 (nd-caml-gpu-ce1.svc.osg-htc.org)",
    "NMSU-Discovery-CE1 (nmsu-discovery-ce1.svc.osg-htc.org)",
    "ORU-Titan-CE1 (oru-titan-ce1.svc.opensciencegrid.org)",
-   "OU-Sooner-CE1 (ou-sooner-ce1.svc.osg-htc.org)",
    "PDX-Coeus-CE1 (pdx-coeus-ce1.svc.osg-htc.org)",
    "PSU-LIGO (psu-ligo-ce1.svc.opensciencegrid.org)",
    "Rhodes-HPC-CE1 (rhodes-hpc-ce1.svc.osg-htc.org)",
@@ -166,12 +169,13 @@
   ]
  ],
  "cc_star_gpu_count": [
-  12,
-  16,
-  22
+  13,
+  17,
+  23
  ],
  "cc_star_gpu_fqdns": [
   [
+   "Boise-State-Borah-CE1 (boise-state-borah-ce1.svc.osg-htc.org)",
    "MTState-Tempest-CE1 (mtstate-tempest-ce1.svc.opensciencegrid.org)",
    "NCSU-OSG-CE1 (ncsu-osg-ce1.svc.osg-htc.org)",
    "ND-CAML-GPU-CE1 (nd-caml-gpu-ce1.svc.osg-htc.org)",
@@ -192,6 +196,7 @@
    "MTState-Tempest-CE1 (mtstate-tempest-ce1.svc.opensciencegrid.org)",
    "NCSU-OSG-CE1 (ncsu-osg-ce1.svc.osg-htc.org)",
    "ND-CAML-GPU-CE1 (nd-caml-gpu-ce1.svc.osg-htc.org)",
+   "NMSU-Discovery-CE1 (nmsu-discovery-ce1.svc.osg-htc.org)",
    "OU-Sooner-CE1 (ou-sooner-ce1.svc.osg-htc.org)",
    "PDX-Coeus-CE1 (pdx-coeus-ce1.svc.osg-htc.org)",
    "PSU-LIGO (psu-ligo-ce1.svc.opensciencegrid.org)",
@@ -214,6 +219,7 @@
    "MTState-Tempest-CE1 (mtstate-tempest-ce1.svc.opensciencegrid.org)",
    "NCSU-OSG-CE1 (ncsu-osg-ce1.svc.osg-htc.org)",
    "ND-CAML-GPU-CE1 (nd-caml-gpu-ce1.svc.osg-htc.org)",
+   "NMSU-Discovery-CE1 (nmsu-discovery-ce1.svc.osg-htc.org)",
    "OU-Sooner-CE1 (ou-sooner-ce1.svc.osg-htc.org)",
    "PDX-Coeus-CE1 (pdx-coeus-ce1.svc.osg-htc.org)",
    "PSU-LIGO (psu-ligo-ce1.svc.opensciencegrid.org)",
@@ -229,30 +235,30 @@
   ]
  ],
  "cc_star_gpu_usage": [
-  "6,300",
-  "214,293",
-  "2,543,089"
+  "7,455",
+  "214,776",
+  "2,552,354"
  ],
  "cc_star_usage": [
-  "1,188,190",
-  "27,737,665",
-  "306,832,966"
+  "747,268",
+  "27,573,279",
+  "306,509,031"
  ],
  "gpu_usage": [
-  "29,671",
-  "765,419",
-  "6,169,031"
+  "30,084",
+  "781,202",
+  "6,205,077"
  ],
- "last_update": 1796712664,
- "last_update_str": "2026-12-08 00:51",
+ "last_update": 1796799109,
+ "last_update_str": "2026-12-09 00:51",
  "multi_inst": [
-  "176,129",
-  "15,673,829",
-  "147,343,199"
+  "649,094",
+  "18,703,982",
+  "150,929,132"
  ],
  "osg_connect": [
-  "1,014,402",
-  "30,044,850",
-  "345,645,321"
+  "927,142",
+  "29,794,020",
+  "345,883,561"
  ]
 }
