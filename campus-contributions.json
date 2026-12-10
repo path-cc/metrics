@@ -1,7 +1,7 @@
 {
-  "begin_date": "2026-11-09",
-  "end_date": "2026-12-08",
-  "generated_at": "2026-12-09 12:23",
+  "begin_date": "2026-11-10",
+  "end_date": "2026-12-09",
+  "generated_at": "2026-12-10 00:51",
   "oscf": {
     "facilities": [
       "American Museum of Natural History",
@@ -23,7 +23,6 @@
       "Franklin & Marshall College",
       "George Washington University",
       "Georgia State University",
-      "Harrisburg University of Science and Technology",
       "Indiana University",
       "Inter-University Centre for Astronomy and Astrophysics",
       "Jackson State University",
@@ -96,7 +95,7 @@
       "Villanova University",
       "Wayne State University"
     ],
-    "num_facilities": 91
+    "num_facilities": 90
   },
   "oscf_or_osdf": {
     "facilities": [
@@ -121,7 +120,6 @@
       "Franklin & Marshall College",
       "George Washington University",
       "Georgia State University",
-      "Harrisburg University of Science and Technology",
       "Hewlett Packard Enterprise (United States)",
       "Indiana University",
       "Institut National de Physique Nucl\u00e9aire et de Physique des Particules",
@@ -208,7 +206,7 @@
       "Villanova University",
       "Wayne State University"
     ],
-    "num_facilities": 107
+    "num_facilities": 106
   },
   "osdf": {
     "facilities": [

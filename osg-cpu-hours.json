@@ -1,8 +1,8 @@
 {
  "all_non_lhc": [
-  "1,605,285",
-  "48,741,840",
-  "497,218,854"
+  "1,555,899",
+  "49,053,537",
+  "497,858,967"
  ],
  "amnh_count": [
   0,
@@ -23,8 +23,8 @@
  ],
  "amnh_usage": [
   "0",
-  "259,883",
-  "6,740,098"
+  "250,596",
+  "6,723,716"
  ],
  "campus_orgs": [
   "0",
@@ -55,6 +55,7 @@
    "NMSU-Discovery-CE1 (nmsu-discovery-ce1.svc.osg-htc.org)",
    "ORU-Titan-CE1 (oru-titan-ce1.svc.opensciencegrid.org)",
    "PDX-Coeus-CE1 (pdx-coeus-ce1.svc.osg-htc.org)",
+   "PDX-Orca-CE1 (pdx-orca-ce1.svc.osg-htc.org)",
    "PSU-LIGO (psu-ligo-ce1.svc.opensciencegrid.org)",
    "Rhodes-HPC-CE1 (rhodes-hpc-ce1.svc.osg-htc.org)",
    "SIUE-Kyna-CE1 (siue-kyna-ce1.svc.osg-htc.org)",
@@ -70,7 +71,6 @@
    "UTC-Epyc (utc-epyc-ce1.svc.opensciencegrid.org)",
    "UTEP-Punakha-CE1 (utep-punakha-ce1.svc.osg-htc.org)",
    "UWM-Mortimer-CE1 (uwm-mortimer-ce1.svc.osg-htc.org)",
-   "VU-AUGIE-CE1 (vu-augie-ce1.svc.opensciencegrid.org)",
    "WSU-GRID-CE1 (wsu-grid-ce1.svc.opensciencegrid.org)"
   ],
   [
@@ -169,7 +169,7 @@
   ]
  ],
  "cc_star_gpu_count": [
-  13,
+  12,
   17,
   23
  ],
@@ -181,7 +181,6 @@
    "ND-CAML-GPU-CE1 (nd-caml-gpu-ce1.svc.osg-htc.org)",
    "OU-Sooner-CE1 (ou-sooner-ce1.svc.osg-htc.org)",
    "PDX-Coeus-CE1 (pdx-coeus-ce1.svc.osg-htc.org)",
-   "PSU-LIGO (psu-ligo-ce1.svc.opensciencegrid.org)",
    "SLU-Libra-CE1 (slu-libra-ce1.svc.osg-htc.org)",
    "TCNJ-ELSA-CE2 (tcnj-elsa-ce2.svc.opensciencegrid.org)",
    "UIUC-TGI-RAILS-CE1 (uiuc-tgi-rails-ce1.svc.osg-htc.org)",
@@ -235,30 +234,30 @@
   ]
  ],
  "cc_star_gpu_usage": [
-  "7,455",
-  "214,776",
-  "2,552,354"
+  "7,890",
+  "213,192",
+  "2,559,373"
  ],
  "cc_star_usage": [
-  "747,268",
-  "27,573,279",
-  "306,509,031"
+  "1,057,584",
+  "27,311,732",
+  "307,056,502"
  ],
  "gpu_usage": [
-  "30,084",
-  "781,202",
-  "6,205,077"
+  "33,449",
+  "792,460",
+  "6,235,080"
  ],
- "last_update": 1796840596,
- "last_update_str": "2026-12-09 12:23",
+ "last_update": 1796885497,
+ "last_update_str": "2026-12-10 00:51",
  "multi_inst": [
-  "649,267",
-  "18,704,154",
-  "150,929,304"
+  "217,986",
+  "18,369,870",
+  "150,785,181"
  ],
  "osg_connect": [
-  "956,018",
-  "30,037,686",
-  "346,127,227"
+  "1,337,912",
+  "30,683,666",
+  "346,911,464"
  ]
 }
