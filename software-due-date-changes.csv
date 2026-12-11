@@ -1,6 +1,7 @@
 Issue key,Assignee,Original Due Date,Current Due Date,Number of Due Date Changes
-HTCONDOR-4149,John (TJ) Knoeller,None,None,0
-HTCONDOR-4148,Greg Thain,None,None,0
+HTCONDOR-4151,Jaime Frey,None,None,0
+HTCONDOR-4149,Jaime Frey,None,None,0
+HTCONDOR-4148,Cole Bollig,None,None,0
 HTCONDOR-4147,Greg Thain,None,None,0
 HTCONDOR-4146,Cole Bollig,None,None,0
 HTCONDOR-4145,Greg Thain,None,None,0
@@ -3738,6 +3739,7 @@ HTCONDOR-4,Greg Thain,None,None,0
 HTCONDOR-3,None,None,None,0
 HTCONDOR-2,Greg Thain,None,None,0
 HTCONDOR-1,Greg Thain,None,None,0
+SOFTWARE-6473,None,None,None,0
 SOFTWARE-6471,None,None,None,0
 SOFTWARE-6470,None,None,None,0
 SOFTWARE-6469,Mat Selmeci,None,None,0
