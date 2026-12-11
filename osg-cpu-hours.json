@@ -1,8 +1,8 @@
 {
  "all_non_lhc": [
-  "1,555,899",
-  "49,053,537",
-  "497,858,967"
+  "1,045,476",
+  "48,562,307",
+  "497,900,724"
  ],
  "amnh_count": [
   0,
@@ -23,8 +23,8 @@
  ],
  "amnh_usage": [
   "0",
-  "250,596",
-  "6,723,716"
+  "243,468",
+  "6,702,534"
  ],
  "campus_orgs": [
   "0",
@@ -32,7 +32,7 @@
   "162,322"
  ],
  "cc_star_count": [
-  34,
+  35,
   40,
   50
  ],
@@ -51,13 +51,14 @@
    "MTState-Tempest-CE1 (mtstate-tempest-ce1.svc.opensciencegrid.org)",
    "Maine-Penobscot-CE1 (maine-penobscot-ce1.svc.opensciencegrid.org)",
    "Missouri-Hellbender-CE1 (missouri-hellbender-ce1.svc.opensciencegrid.org)",
+   "NCSU-OSG-CE1 (ncsu-osg-ce1.svc.osg-htc.org)",
    "ND-CAML-GPU-CE1 (nd-caml-gpu-ce1.svc.osg-htc.org)",
    "NMSU-Discovery-CE1 (nmsu-discovery-ce1.svc.osg-htc.org)",
    "ORU-Titan-CE1 (oru-titan-ce1.svc.opensciencegrid.org)",
+   "OU-Sooner-CE1 (ou-sooner-ce1.svc.osg-htc.org)",
    "PDX-Coeus-CE1 (pdx-coeus-ce1.svc.osg-htc.org)",
    "PDX-Orca-CE1 (pdx-orca-ce1.svc.osg-htc.org)",
    "PSU-LIGO (psu-ligo-ce1.svc.opensciencegrid.org)",
-   "Rhodes-HPC-CE1 (rhodes-hpc-ce1.svc.osg-htc.org)",
    "SIUE-Kyna-CE1 (siue-kyna-ce1.svc.osg-htc.org)",
    "SLU-Libra-CE1 (slu-libra-ce1.svc.osg-htc.org)",
    "SU-ITS-AD-CE4 (its-condor-ce4.ad.syr.edu)",
@@ -234,30 +235,30 @@
   ]
  ],
  "cc_star_gpu_usage": [
-  "7,890",
-  "213,192",
-  "2,559,373"
+  "6,322",
+  "210,159",
+  "2,565,394"
  ],
  "cc_star_usage": [
-  "1,057,584",
-  "27,311,732",
-  "307,056,502"
+  "455,333",
+  "26,872,102",
+  "306,575,889"
  ],
  "gpu_usage": [
-  "33,449",
-  "792,460",
-  "6,235,080"
+  "25,367",
+  "794,198",
+  "6,254,708"
  ],
- "last_update": 1796885497,
- "last_update_str": "2026-12-10 00:51",
+ "last_update": 1796971909,
+ "last_update_str": "2026-12-11 00:51",
  "multi_inst": [
-  "217,986",
-  "18,369,870",
-  "150,785,181"
+  "144,972",
+  "17,912,601",
+  "150,673,986"
  ],
  "osg_connect": [
-  "1,337,912",
-  "30,683,666",
-  "346,911,464"
+  "900,503",
+  "30,649,706",
+  "347,064,415"
  ]
 }
