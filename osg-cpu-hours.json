@@ -1,8 +1,8 @@
 {
  "all_non_lhc": [
-  "970,605",
-  "46,211,076",
-  "498,478,648"
+  "1,326,644",
+  "49,221,965",
+  "501,968,399"
  ],
  "amnh_count": [
   0,
@@ -23,8 +23,8 @@
  ],
  "amnh_usage": [
   "0",
-  "217,820",
-  "6,645,845"
+  "212,755",
+  "6,636,037"
  ],
  "campus_orgs": [
   "0",
@@ -32,16 +32,16 @@
   "162,322"
  ],
  "cc_star_count": [
-  32,
+  33,
   41,
   50
  ],
  "cc_star_fqdns": [
   [
+   "ASU-Sol-CE1 (asu-sol-ce1.svc.opensciencegrid.org)",
    "Alabama-CHPC-CE1 (ua-hpc-ce1.svc.osg-htc.org)",
    "Boise-State-Borah-CE1 (boise-state-borah-ce1.svc.osg-htc.org)",
    "Duke-NCShare-CE1 (duke-ncshare-ce1.svc.osg-htc.org)",
-   "FANDM-ITS-CE1 (fandm-its-ce1.svc.opensciencegrid.org)",
    "Hawaii-Koa-CE1 (hawaii-koa-ce1.svc.osg-htc.org)",
    "LEHIGH-HAWK-CE (osg-hawk-ce.cc.lehigh.edu)",
    "LSUHSC-Tigerfish-CE2 (lsuhsc-tf-ce2.svc.opensciencegrid.org)",
@@ -49,11 +49,13 @@
    "MTState-Tempest-CE1 (mtstate-tempest-ce1.svc.opensciencegrid.org)",
    "Maine-Penobscot-CE1 (maine-penobscot-ce1.svc.opensciencegrid.org)",
    "Missouri-Hellbender-CE1 (missouri-hellbender-ce1.svc.opensciencegrid.org)",
+   "NCSU-OSG-CE1 (ncsu-osg-ce1.svc.osg-htc.org)",
    "ND-CAML-GPU-CE1 (nd-caml-gpu-ce1.svc.osg-htc.org)",
    "NMSU-Discovery-CE1 (nmsu-discovery-ce1.svc.osg-htc.org)",
    "ORU-Titan-CE1 (oru-titan-ce1.svc.opensciencegrid.org)",
    "ORU-Titan-CE2 (htcce.orca.offn.onenet.net)",
    "PDX-Coeus-CE1 (pdx-coeus-ce1.svc.osg-htc.org)",
+   "PDX-Orca-CE1 (pdx-orca-ce1.svc.osg-htc.org)",
    "PSU-LIGO (psu-ligo-ce1.svc.opensciencegrid.org)",
    "SIUE-Kyna-CE1 (siue-kyna-ce1.svc.osg-htc.org)",
    "SLU-Libra-CE1 (slu-libra-ce1.svc.osg-htc.org)",
@@ -66,7 +68,6 @@
    "UConn-OSG_CE (gluskap.phys.uconn.edu)",
    "UIUC-TGI-RAILS-CE1 (uiuc-tgi-rails-ce1.svc.osg-htc.org)",
    "UTC-Epyc (utc-epyc-ce1.svc.opensciencegrid.org)",
-   "UTEP-Punakha-CE1 (utep-punakha-ce1.svc.osg-htc.org)",
    "UWM-Mortimer-CE1 (uwm-mortimer-ce1.svc.osg-htc.org)",
    "VU-AUGIE-CE1 (vu-augie-ce1.svc.opensciencegrid.org)",
    "WSU-GRID-CE1 (wsu-grid-ce1.svc.opensciencegrid.org)"
@@ -180,11 +181,11 @@
    "ND-CAML-GPU-CE1 (nd-caml-gpu-ce1.svc.osg-htc.org)",
    "OU-Sooner-CE1 (ou-sooner-ce1.svc.osg-htc.org)",
    "PDX-Coeus-CE1 (pdx-coeus-ce1.svc.osg-htc.org)",
+   "PSU-LIGO (psu-ligo-ce1.svc.opensciencegrid.org)",
    "SLU-Libra-CE1 (slu-libra-ce1.svc.osg-htc.org)",
    "TCNJ-ELSA-CE2 (tcnj-elsa-ce2.svc.opensciencegrid.org)",
    "UIUC-TGI-RAILS-CE1 (uiuc-tgi-rails-ce1.svc.osg-htc.org)",
    "UTC-Epyc (utc-epyc-ce1.svc.opensciencegrid.org)",
-   "UTEP-Punakha-CE1 (utep-punakha-ce1.svc.osg-htc.org)",
    "WSU-GRID-CE1 (wsu-grid-ce1.svc.opensciencegrid.org)"
   ],
   [
@@ -233,30 +234,30 @@
   ]
  ],
  "cc_star_gpu_usage": [
-  "7,908",
-  "225,677",
-  "2,599,860"
+  "5,401",
+  "227,449",
+  "2,608,841"
  ],
  "cc_star_usage": [
-  "1,648,627",
-  "27,244,275",
-  "307,793,963"
+  "603,922",
+  "26,870,549",
+  "307,662,944"
  ],
  "gpu_usage": [
-  "24,925",
-  "838,207",
-  "6,331,045"
+  "34,206",
+  "856,186",
+  "6,362,289"
  ],
- "last_update": 1797317457,
- "last_update_str": "2026-12-15 00:50",
+ "last_update": 1797403851,
+ "last_update_str": "2026-12-16 00:50",
  "multi_inst": [
-  "79,778",
-  "15,956,035",
-  "150,290,072"
+  "454,101",
+  "18,710,297",
+  "153,352,911"
  ],
  "osg_connect": [
-  "890,827",
-  "30,255,041",
-  "348,026,253"
+  "872,542",
+  "30,511,668",
+  "348,453,166"
  ]
 }
