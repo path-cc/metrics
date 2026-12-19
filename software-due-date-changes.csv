@@ -1,11 +1,16 @@
 Issue key,Assignee,Original Due Date,Current Due Date,Number of Due Date Changes
-HTCONDOR-4158,Greg Thain,None,None,0
+HTCONDOR-4163,Greg Thain,None,None,0
+HTCONDOR-4162,Todd L Miller,None,None,0
+HTCONDOR-4161,John (TJ) Knoeller,None,None,0
+HTCONDOR-4160,Greg Thain,None,None,0
+HTCONDOR-4159,Greg Thain,None,None,0
+HTCONDOR-4158,Todd L Miller,None,None,0
 HTCONDOR-4157,Cole Bollig,None,None,0
 HTCONDOR-4156,John (TJ) Knoeller,None,None,0
 HTCONDOR-4154,Todd L Miller,None,None,0
 HTCONDOR-4153,Greg Thain,None,None,0
 HTCONDOR-4152,Greg Thain,None,None,0
-HTCONDOR-4151,Jaime Frey,None,None,0
+HTCONDOR-4151,Greg Thain,None,None,0
 HTCONDOR-4149,John (TJ) Knoeller,None,None,0
 HTCONDOR-4148,Cole Bollig,None,None,0
 HTCONDOR-4147,Greg Thain,None,None,0
@@ -3867,6 +3872,7 @@ SOFTWARE-6334,Tim Theisen,None,2026-04-24,1
 SOFTWARE-6333,MATTHEW WESTPHALL,None,None,7
 SOFTWARE-6332,Tim Theisen,None,None,0
 SOFTWARE-6331,MATTHEW WESTPHALL,None,None,0
+SOFTWARE-6330,Mat Selmeci,None,None,0
 SOFTWARE-6329,Tim Theisen,None,2026-09-11,7
 SOFTWARE-6326,Brian Lin,2026-01-15,2026-04-16,1
 SOFTWARE-6324,Tim Theisen,None,None,0

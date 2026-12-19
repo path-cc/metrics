@@ -1,7 +1,7 @@
 {
-  "begin_date": "2026-11-18",
-  "end_date": "2026-12-17",
-  "generated_at": "2026-12-18 00:51",
+  "begin_date": "2026-11-19",
+  "end_date": "2026-12-18",
+  "generated_at": "2026-12-19 00:50",
   "oscf": {
     "facilities": [
       "American Museum of Natural History",
@@ -29,6 +29,7 @@
       "Joint Institute for Nuclear Research",
       "Kansas State University",
       "Kent State University",
+      "Korea Institute of Science & Technology Information",
       "Lafayette College",
       "Langston University",
       "Lawrence Berkeley National Laboratory",
@@ -95,7 +96,7 @@
       "Villanova University",
       "Wayne State University"
     ],
-    "num_facilities": 90
+    "num_facilities": 91
   },
   "oscf_or_osdf": {
     "facilities": [
