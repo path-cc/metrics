@@ -1,8 +1,8 @@
 {
  "all_non_lhc": [
-  "928,197",
-  "48,307,449",
-  "501,911,659"
+  "1,306,762",
+  "48,277,061",
+  "501,973,260"
  ],
  "amnh_count": [
   0,
@@ -24,7 +24,7 @@
  "amnh_usage": [
   "0",
   "181,005",
-  "6,574,061"
+  "6,556,330"
  ],
  "campus_orgs": [
   "0",
@@ -32,13 +32,12 @@
   "162,322"
  ],
  "cc_star_count": [
-  34,
+  28,
   41,
   50
  ],
  "cc_star_fqdns": [
   [
-   "Alabama-CHPC-CE1 (ua-hpc-ce1.svc.osg-htc.org)",
    "Boise-State-Borah-CE1 (boise-state-borah-ce1.svc.osg-htc.org)",
    "Duke-NCShare-CE1 (duke-ncshare-ce1.svc.osg-htc.org)",
    "Hawaii-Koa-CE1 (hawaii-koa-ce1.svc.osg-htc.org)",
@@ -54,11 +53,7 @@
    "ORU-Titan-CE1 (oru-titan-ce1.svc.opensciencegrid.org)",
    "ORU-Titan-CE2 (htcce.orca.offn.onenet.net)",
    "OU-Sooner-CE1 (ou-sooner-ce1.svc.osg-htc.org)",
-   "PDX-Coeus-CE1 (pdx-coeus-ce1.svc.osg-htc.org)",
-   "PDX-Orca-CE1 (pdx-orca-ce1.svc.osg-htc.org)",
    "PSU-LIGO (psu-ligo-ce1.svc.opensciencegrid.org)",
-   "Rhodes-HPC-CE1 (rhodes-hpc-ce1.svc.osg-htc.org)",
-   "SIUE-Kyna-CE1 (siue-kyna-ce1.svc.osg-htc.org)",
    "SLU-Libra-CE1 (slu-libra-ce1.svc.osg-htc.org)",
    "SU-ITS-AD-CE4 (its-condor-ce4.ad.syr.edu)",
    "SU-ITS-CE2 (its-condor-ce2.syr.edu)",
@@ -70,7 +65,6 @@
    "UIUC-TGI-RAILS-CE1 (uiuc-tgi-rails-ce1.svc.osg-htc.org)",
    "UTC-Epyc (utc-epyc-ce1.svc.opensciencegrid.org)",
    "UWM-Mortimer-CE1 (uwm-mortimer-ce1.svc.osg-htc.org)",
-   "VU-AUGIE-CE1 (vu-augie-ce1.svc.opensciencegrid.org)",
    "WSU-GRID-CE1 (wsu-grid-ce1.svc.opensciencegrid.org)"
   ],
   [
@@ -182,10 +176,10 @@
    "ND-CAML-GPU-CE1 (nd-caml-gpu-ce1.svc.osg-htc.org)",
    "OU-Sooner-CE1 (ou-sooner-ce1.svc.osg-htc.org)",
    "PDX-Coeus-CE1 (pdx-coeus-ce1.svc.osg-htc.org)",
+   "PSU-LIGO (psu-ligo-ce1.svc.opensciencegrid.org)",
    "SLU-Libra-CE1 (slu-libra-ce1.svc.osg-htc.org)",
    "TCNJ-ELSA-CE2 (tcnj-elsa-ce2.svc.opensciencegrid.org)",
    "UIUC-TGI-RAILS-CE1 (uiuc-tgi-rails-ce1.svc.osg-htc.org)",
-   "UTC-Epyc (utc-epyc-ce1.svc.opensciencegrid.org)",
    "WSU-GRID-CE1 (wsu-grid-ce1.svc.opensciencegrid.org)"
   ],
   [
@@ -234,30 +228,30 @@
   ]
  ],
  "cc_star_gpu_usage": [
-  "5,196",
-  "219,338",
-  "2,618,938"
+  "3,907",
+  "218,612",
+  "2,624,401"
  ],
  "cc_star_usage": [
-  "439,433",
-  "26,077,861",
-  "307,098,851"
+  "671,355",
+  "25,977,541",
+  "307,110,304"
  ],
  "gpu_usage": [
-  "6,510",
-  "812,995",
-  "6,357,561"
+  "4,590",
+  "795,609",
+  "6,351,010"
  ],
- "last_update": 1797663063,
- "last_update_str": "2026-12-19 00:51",
+ "last_update": 1797749460,
+ "last_update_str": "2026-12-20 00:51",
  "multi_inst": [
-  "197,917",
-  "18,919,392",
-  "154,255,813"
+  "499,418",
+  "19,114,840",
+  "154,742,552"
  ],
  "osg_connect": [
-  "730,280",
-  "29,388,057",
-  "347,493,523"
+  "807,343",
+  "29,162,220",
+  "347,068,385"
  ]
 }
