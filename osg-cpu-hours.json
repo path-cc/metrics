@@ -1,8 +1,8 @@
 {
  "all_non_lhc": [
-  "1,018,507",
-  "47,805,323",
-  "502,177,534"
+  "1,262,953",
+  "47,494,521",
+  "502,789,874"
  ],
  "amnh_count": [
   0,
@@ -23,8 +23,8 @@
  ],
  "amnh_usage": [
   "0",
-  "181,005",
-  "6,526,853"
+  "179,977",
+  "6,500,607"
  ],
  "campus_orgs": [
   "0",
@@ -32,7 +32,7 @@
   "162,322"
  ],
  "cc_star_count": [
-  24,
+  31,
   41,
   50
  ],
@@ -45,17 +45,24 @@
    "LSUHSC-Tigerfish-CE2 (lsuhsc-tf-ce2.svc.opensciencegrid.org)",
    "MI-HORUS-CE2 (mi-horus-ce2.svc.osg-htc.org)",
    "MTState-Tempest-CE1 (mtstate-tempest-ce1.svc.opensciencegrid.org)",
+   "Maine-Penobscot-CE1 (maine-penobscot-ce1.svc.opensciencegrid.org)",
+   "Missouri-Hellbender-CE1 (missouri-hellbender-ce1.svc.opensciencegrid.org)",
+   "NCSU-OSG-CE1 (ncsu-osg-ce1.svc.osg-htc.org)",
    "ND-CAML-GPU-CE1 (nd-caml-gpu-ce1.svc.osg-htc.org)",
    "NMSU-Discovery-CE1 (nmsu-discovery-ce1.svc.osg-htc.org)",
-   "ORU-Titan-CE1 (oru-titan-ce1.svc.opensciencegrid.org)",
    "ORU-Titan-CE2 (htcce.orca.offn.onenet.net)",
+   "OU-Sooner-CE1 (ou-sooner-ce1.svc.osg-htc.org)",
+   "PDX-Coeus-CE1 (pdx-coeus-ce1.svc.osg-htc.org)",
+   "PDX-Orca-CE1 (pdx-orca-ce1.svc.osg-htc.org)",
    "PSU-LIGO (psu-ligo-ce1.svc.opensciencegrid.org)",
+   "Rhodes-HPC-CE1 (rhodes-hpc-ce1.svc.osg-htc.org)",
    "SLU-Libra-CE1 (slu-libra-ce1.svc.osg-htc.org)",
    "SU-ITS-AD-CE4 (its-condor-ce4.ad.syr.edu)",
    "SU-ITS-CE2 (its-condor-ce2.syr.edu)",
    "SU-ITS-CE3 (its-condor-ce3.syr.edu)",
    "TCNJ-ELSA-CE2 (tcnj-elsa-ce2.svc.opensciencegrid.org)",
    "UAH-Voyager-CE1 (uah-voyager-ce1.svc.osg-htc.org)",
+   "UCMerced-Pinnacles-CE1 (ucmerced-pinnacles-ce1.svc.opensciencegrid.org)",
    "UConn-OSG_CE (gluskap.phys.uconn.edu)",
    "UIUC-TGI-RAILS-CE1 (uiuc-tgi-rails-ce1.svc.osg-htc.org)",
    "UTC-Epyc (utc-epyc-ce1.svc.opensciencegrid.org)",
@@ -224,30 +231,30 @@
   ]
  ],
  "cc_star_gpu_usage": [
-  "3,817",
-  "213,589",
-  "2,633,008"
+  "3,800",
+  "210,824",
+  "2,637,008"
  ],
  "cc_star_usage": [
-  "617,309",
-  "25,594,456",
-  "306,801,781"
+  "835,575",
+  "25,712,900",
+  "306,872,836"
  ],
  "gpu_usage": [
-  "5,095",
-  "771,035",
-  "6,349,807"
+  "6,455",
+  "753,788",
+  "6,347,698"
  ],
- "last_update": 1797835922,
- "last_update_str": "2026-12-21 00:52",
+ "last_update": 1797922248,
+ "last_update_str": "2026-12-22 00:50",
  "multi_inst": [
-  "194,769",
-  "18,761,496",
-  "154,888,087"
+  "116,186",
+  "18,280,351",
+  "154,927,573"
  ],
  "osg_connect": [
-  "823,738",
-  "29,043,826",
-  "347,127,124"
+  "1,146,767",
+  "29,214,169",
+  "347,699,979"
  ]
 }
