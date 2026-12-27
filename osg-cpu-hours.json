@@ -1,8 +1,8 @@
 {
  "all_non_lhc": [
-  "798,122",
-  "45,811,756",
-  "494,831,602"
+  "860,265",
+  "44,828,604",
+  "490,143,286"
  ],
  "amnh_count": [
   0,
@@ -23,13 +23,13 @@
  ],
  "amnh_usage": [
   "0",
-  "149,083",
-  "6,209,819"
+  "135,180",
+  "6,050,879"
  ],
  "campus_orgs": [
   "0",
   "0",
-  "152,085"
+  "146,210"
  ],
  "cc_star_count": [
   26,
@@ -44,6 +44,7 @@
    "LSUHSC-Tigerfish-CE2 (lsuhsc-tf-ce2.svc.opensciencegrid.org)",
    "MI-HORUS-CE2 (mi-horus-ce2.svc.osg-htc.org)",
    "MTState-Tempest-CE1 (mtstate-tempest-ce1.svc.opensciencegrid.org)",
+   "Maine-Penobscot-CE1 (maine-penobscot-ce1.svc.opensciencegrid.org)",
    "Missouri-Hellbender-CE1 (missouri-hellbender-ce1.svc.opensciencegrid.org)",
    "ND-CAML-GPU-CE1 (nd-caml-gpu-ce1.svc.osg-htc.org)",
    "NMSU-Discovery-CE1 (nmsu-discovery-ce1.svc.osg-htc.org)",
@@ -58,7 +59,6 @@
    "SU-ITS-CE3 (its-condor-ce3.syr.edu)",
    "TCNJ-ELSA-CE2 (tcnj-elsa-ce2.svc.opensciencegrid.org)",
    "UAH-Voyager-CE1 (uah-voyager-ce1.svc.osg-htc.org)",
-   "UCMerced-Pinnacles-CE1 (ucmerced-pinnacles-ce1.svc.opensciencegrid.org)",
    "UConn-OSG_CE (gluskap.phys.uconn.edu)",
    "UIUC-TGI-RAILS-CE1 (uiuc-tgi-rails-ce1.svc.osg-htc.org)",
    "UTC-Epyc (utc-epyc-ce1.svc.opensciencegrid.org)",
@@ -226,30 +226,30 @@
   ]
  ],
  "cc_star_gpu_usage": [
-  "5,144",
-  "201,948",
-  "2,616,261"
+  "3,730",
+  "200,418",
+  "2,609,264"
  ],
  "cc_star_usage": [
-  "687,883",
-  "25,721,399",
-  "301,461,014"
+  "892,377",
+  "25,435,688",
+  "298,507,049"
  ],
  "gpu_usage": [
-  "19,050",
-  "671,135",
-  "6,205,237"
+  "7,237",
+  "654,187",
+  "6,142,582"
  ],
- "last_update": 1798267866,
- "last_update_str": "2026-12-26 00:51",
+ "last_update": 1798354310,
+ "last_update_str": "2026-12-27 00:51",
  "multi_inst": [
-  "10,666",
-  "17,222,506",
-  "153,931,883"
+  "41,611",
+  "16,599,298",
+  "152,329,616"
  ],
  "osg_connect": [
-  "787,456",
-  "28,589,250",
-  "340,747,633"
+  "818,654",
+  "28,229,306",
+  "337,667,460"
  ]
 }
