@@ -1,10 +1,11 @@
 Issue key,Assignee,Original Due Date,Current Due Date,Number of Due Date Changes
-HTCONDOR-4173,Todd L Miller,None,None,0
+HTCONDOR-4177,Jaime Frey,None,None,0
+HTCONDOR-4173,Greg Thain,None,None,0
 HTCONDOR-4171,Greg Thain,None,None,0
 HTCONDOR-4170,Greg Thain,None,None,0
-HTCONDOR-4169,Cole Bollig,None,None,0
+HTCONDOR-4169,Greg Thain,None,None,0
 HTCONDOR-4168,Greg Thain,None,None,0
-HTCONDOR-4167,John (TJ) Knoeller,None,None,0
+HTCONDOR-4167,Cole Bollig,None,None,0
 HTCONDOR-4164,Cole Bollig,None,None,0
 HTCONDOR-4163,Jaime Frey,None,None,0
 HTCONDOR-4162,Greg Thain,None,None,0
@@ -46,11 +47,13 @@ HTCONDOR-4104,Jaime Frey,None,None,0
 HTCONDOR-4103,Greg Thain,None,None,0
 HTCONDOR-4102,Brian Bockelman,None,None,0
 HTCONDOR-4101,Jaime Frey,None,None,0
-HTCONDOR-4099,Cole Bollig,None,2027-01-04,3
+HTCONDOR-4100,Greg Thain,None,None,0
+HTCONDOR-4099,Jason Patton,None,2027-01-04,3
 HTCONDOR-4098,Jaime Frey,None,None,0
 HTCONDOR-4097,Todd L Miller,None,None,0
 HTCONDOR-4096,Greg Thain,None,None,0
 HTCONDOR-4093,John (TJ) Knoeller,None,None,0
+HTCONDOR-4092,Tim Theisen,None,None,0
 HTCONDOR-4091,Tim Theisen,None,None,0
 HTCONDOR-4090,John (TJ) Knoeller,None,None,0
 HTCONDOR-4089,Jason Patton,None,2026-11-27,1
@@ -106,6 +109,7 @@ HTCONDOR-4006,Cole Bollig,None,None,0
 HTCONDOR-4005,Cole Bollig,None,None,0
 HTCONDOR-4003,Todd L Miller,None,None,0
 HTCONDOR-4002,Greg Thain,None,None,0
+HTCONDOR-4001,Todd L Miller,None,None,0
 HTCONDOR-4000,MATTHEW WESTPHALL,None,None,0
 HTCONDOR-3999,John (TJ) Knoeller,None,None,0
 HTCONDOR-3997,Greg Thain,None,None,0
@@ -148,7 +152,7 @@ HTCONDOR-3956,Greg Thain,None,None,0
 HTCONDOR-3955,John (TJ) Knoeller,None,None,0
 HTCONDOR-3954,Jaime Frey,None,None,0
 HTCONDOR-3953,Tim Theisen,None,None,0
-HTCONDOR-3951,Todd L Miller,None,None,0
+HTCONDOR-3951,Cole Bollig,None,None,0
 HTCONDOR-3950,Jaime Frey,None,None,0
 HTCONDOR-3949,Jason Patton,2026-09-28,2026-09-28,0
 HTCONDOR-3948,John (TJ) Knoeller,None,None,0
